@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+logs/
+*.log
+*.local.json
+*credentials*.json
+*service-account*.json
+cookies*.json
+sessions/
+memory/
