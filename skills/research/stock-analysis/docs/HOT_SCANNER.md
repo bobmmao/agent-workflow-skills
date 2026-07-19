@@ -111,7 +111,7 @@ python3 scripts/hot_scanner.py --json
 
 ### Twitter/X (Auth Required)
 
-Uses [bird CLI](https://github.com/steipete/bird) for Twitter search.
+Uses the [`@steipete/bird`](https://www.npmjs.com/package/@steipete/bird) npm package for Twitter search.
 
 **Searches:**
 - `stock OR $SPY OR $QQQ OR earnings`
