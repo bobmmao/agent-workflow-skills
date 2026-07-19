@@ -26,6 +26,7 @@ This catalog groups the public skill set by capability area.
 | `market-environment-analysis` | Assess global market regime, macro context, and risk sentiment. |
 | `stock-analysis` | Analyze stocks and crypto with watchlists, alerts, dividends, hot scanning, and rumor scanning. |
 | `us-stock-radar` | Run ranked US equity screening, ticker deep dives, and watchlist workflows using public data. |
+| `xquik-social-research` | Research current X/Twitter search results, trends, monitors, webhooks, and MCP handoffs through Xquik. |
 
 ## Tools
 

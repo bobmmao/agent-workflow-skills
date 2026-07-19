@@ -10,7 +10,7 @@ This repository is the open-source version of a local agent workflow library. Lo
 | --- | --- |
 | Content | `copywriting`, `social-content`, `community-marketing` |
 | Growth | `apple-mail-sales`, `company-brain`, `lead-handoff`, `scrapling-lead-search` |
-| Research | `market-environment-analysis`, `stock-analysis`, `us-stock-radar` |
+| Research | `market-environment-analysis`, `stock-analysis`, `us-stock-radar`, `xquik-social-research` |
 | Tools | `agent-browser`, `find-skills`, `github`, `summarize` |
 | Governance | `memory-dream`, `memory-triage`, `search-budget-policy`, `skill-vetter` |
 
